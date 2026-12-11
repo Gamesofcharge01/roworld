@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 60">
+  <g fill="#fff">
+    <!-- Main missile body -->
+    <path d="M20 59 h8 l1-30 L29 17 h-10 l0 12 -1 30z"/>
+    <!-- Nose cone -->
+    <path d="M19 17 L24 4 L29 17 Z"/>
+    <!-- Fins -->
+    <path d="M18 46 L11 55 L18 52 z"/>
+    <path d="M30 46 L37 55 L30 52 z"/>
+    <!-- Five separate warheads scattered around the carrier -->
+    <circle cx="10" cy="22" r="2.6"/>
+    <circle cx="38" cy="22" r="2.6"/>
+    <circle cx="7" cy="34" r="2.2"/>
+    <circle cx="41" cy="34" r="2.2"/>
+    <circle cx="24" cy="9" r="2.2"/>
+  </g>
+</svg>
